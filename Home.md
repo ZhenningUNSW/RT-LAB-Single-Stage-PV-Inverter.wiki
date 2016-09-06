@@ -7,5 +7,5 @@ http://www.opal-rt.com/KMP/index.php?/article/AA-00942/0/icpc-error-10236-sfun_d
 
 * Before running the simulation, uncheck the box for limiting data storage of scope up to 5k points. Ran the simulation for 1min, there are visible data missing in the scope(and the data is interpolate by the OPAL-RT). So the waveform is not always the same as expected. Looking for ways to resolve this issue. 
 
-*  When building the simulation model, the powergui module have to be placed in the top level. Possibilities to overrun the powergui within submodel needs to be verified. 
+*  When building the simulation model, the powergui module have to be placed in the top level. Possibility to overrun the powergui within submodel needs to be verified. 
 
