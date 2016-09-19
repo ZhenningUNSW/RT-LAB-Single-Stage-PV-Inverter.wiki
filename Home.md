@@ -9,3 +9,4 @@ http://www.opal-rt.com/KMP/index.php?/article/AA-00942/0/icpc-error-10236-sfun_d
 
 *  When building the simulation model, the powergui module have to be placed in the top level. Possibility to overrun the powergui within submodel needs to be verified. 
 
+* One interesting thing worth noting on how to use op4500 DB connectors. http://www.opal-rt.com/KMP/index.php?/article/AA-00897/10/Problem-Solution/OP4500%3A-Channels-16-to-31-are-not-working.html
